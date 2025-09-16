@@ -1,0 +1,273 @@
+.container {
+    display: grid;
+    grid-template-rows: auto auto auto auto auto;
+    grid-template-areas: 'meni1' 'next1' 'why1' 'latest1' 'digitalbank1';
+    gap: 10px;
+}
+
+.meni {
+    display: grid;
+    grid-template-columns: 2fr 0.5fr 0.5fr 0.5fr 0.5fr 1fr 0.5fr;
+    gap: 5px;
+    grid-area: meni1;
+    padding: 10px;
+    background-color: hsl(0, 100%, 100%);
+    color: hsl(233, 8%, 62%);
+
+}
+
+
+.next {
+    grid-area: next1;
+    background-color: hsl(0, 0%, 98%);
+    display: grid;
+    grid-template-columns: 5fr 5fr;
+    overflow-x: hidden;
+
+}
+
+
+
+.tekst {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-width: 300px;
+    padding: 20px;
+
+}
+
+.tekst h3 {
+    background-color: hsl(136, 64%, 51%);
+    border-radius: 10px;
+    width: 300;
+    align-self: flex-start;
+    color: white;
+    font-size: 16px;
+    padding: 5px;
+    padding-right: 10px;
+    padding-left: 10px;
+
+}
+
+
+.slika {
+    background-image: url("images/bg-intro-desktop.svg");
+    background-size: 1000px 700px;
+    background-repeat: no-repeat;
+    background-position: top right;
+    display: grid;
+    place-items: center;
+    padding-left: 900px;
+
+
+}
+
+
+.slika img {
+    height: 350px;
+    width: 300px;
+
+}
+
+
+.why {
+    grid-area: why1;
+    padding: 10px;
+
+}
+
+.whyy {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 10px;
+}
+
+.latest {
+    grid-area: latest1;
+    padding: 10px;
+    min-height: 250px;
+    gap: 10px;
+
+}
+
+.latestt {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+}
+
+.latestt img {
+    width: 80%;
+    height: 200px;
+    /* фиксна висина за сите слики */
+    object-fit: cover;
+    /* ја скалира и ја сече сликата за да пополни рамката */
+
+
+}
+
+.latestt h5 {
+    margin: 5px;
+
+}
+
+.digitalbank {
+    grid-area: digitalbank1;
+    display: grid;
+    background-color: hsl(233, 26%, 24%);
+    grid-template-columns: 1fr 1fr 1fr 0.3fr;
+    padding: 10px;
+    color: white;
+
+
+
+}
+
+.digitalbank img {
+    margin-top: 5px;
+}
+
+.logo4 {
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+    padding: 10px;
+}
+
+.logoapp img {
+    width: 10%;
+    height: 50%;
+}
+
+.logo {
+
+    padding-left: 30px;
+}
+
+.logoapp {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+
+}
+
+.requestinvite {
+    background-color: hsl(136, 64%, 51%);
+    border-radius: 40px;
+    display: grid;
+    place-items: center;
+    height: 30px;
+    color: white;
+}
+
+.req {
+    background-color: hsl(136, 64%, 51%);
+    border-radius: 40px;
+    text-align: center;
+    height: 30px;
+    margin-top: 35px;
+    display: grid;
+    place-items: center;
+}
+
+@media screen and (max-width: 650px) {
+
+    .home,
+    .requestinvite,
+    .about,
+    .contact,
+    .block,
+    .careers {
+        display: none;
+        /* ги крие овие елементи на мобилни */
+    }
+
+
+
+    .slika {
+        padding-left: 0;
+        /* да се намести сликата */
+        background-size: cover;
+        
+    }
+
+    .next {
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+
+ .tekst{
+    display: grid;
+    place-items: center;
+
+ }
+   
+
+    .slika {
+        order: 1;
+    }
+
+    .tekst {
+        order: 2;
+    }
+
+    .why{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .whyy {
+        display: grid;
+        grid-template-columns: 1fr; 
+        place-items: center;
+        
+    }
+
+    .latestt {
+        display: flex;
+        flex-direction: column;
+        
+    }
+    .latest h3{
+        text-align: center;
+    }
+
+    .lat1, .lat2, .lat3, .lat4{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .digitalbank{
+        display: grid;
+        grid-template-columns: 1fr;
+        place-items: center;
+   
+
+    }
+    .logo4{
+        order: 1;
+    }
+    .logoapp{
+        order: 2;
+    }
+    .logoapp img {
+    width: 30%;
+    height: 50%;
+}
+    .about2{
+        order: 3;
+    }
+    .careers2{
+        order: 4;
+        margin-left: 45px;
+    }
+ 
+   
+    .req{
+        order: 5;
+    }
+
+
+}
